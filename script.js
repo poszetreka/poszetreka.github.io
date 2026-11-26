@@ -1,5 +1,5 @@
 /* =========================================
-   Single Bar Chart Visualization
+   Single Vertical Bar Chart
    Built with Chart.js
    ========================================= */
 
@@ -41,7 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             ]
         },
-            options: {
+        options: {
             responsive: true,
             maintainAspectRatio: false,
             plugins: {
@@ -86,7 +86,6 @@ document.addEventListener("DOMContentLoaded", () => {
                         color: "#64748b",
                         font: { size: 13, weight: "600" }
                     }
-                }
                 }
             },
             animation: {
