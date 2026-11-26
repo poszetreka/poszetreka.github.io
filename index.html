@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Insights Dashboard | poszetreka.github.io</title>
-    <meta name="description" content="An interactive data visualization dashboard built with HTML, CSS, and Chart.js.">
+    <title>Users by Region | poszetreka.github.io</title>
+    <meta name="description" content="A simple bar chart visualization showing users by geographic region.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -16,95 +16,28 @@
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-brand">DATA<span>VIZ</span></div>
-        <ul class="nav-links">
-            <li><a href="#overview" class="active">Overview</a></li>
-            <li><a href="#revenue">Revenue</a></li>
-            <li><a href="#users">Users</a></li>
-            <li><a href="#geography">Geography</a></li>
-        </ul>
     </nav>
 
     <!-- Header / Hero -->
     <header class="hero">
         <div class="hero-content">
-            <h1>Data Insights Dashboard</h1>
-            <p class="hero-subtitle">Visualizing key metrics with interactive charts and real-world sample data.</p>
+            <h1>Users by Region</h1>
+            <p class="hero-subtitle">Geographic distribution of the user base displayed in a bar chart.</p>
         </div>
     </header>
 
     <main class="container">
-
-        <!-- Overview Section -->
-        <section id="overview" class="card-section">
+        <section class="card-section">
             <div class="card">
                 <div class="card-header">
-                    <h2>Key Metrics Overview</h2>
-                    <p>At-a-glance summary of the most important performance indicators.</p>
-                </div>
-                <div class="metrics-grid">
-                    <div class="metric-card">
-                        <div class="metric-value">$1.24M</div>
-                        <div class="metric-label">Total Revenue</div>
-                        <div class="metric-change positive">+12.4% vs last month</div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-value">48.2K</div>
-                        <div class="metric-label">Active Users</div>
-                        <div class="metric-change positive">+8.1% vs last month</div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-value">94.2%</div>
-                        <div class="metric-label">Uptime</div>
-                        <div class="metric-change positive">+0.3% vs last month</div>
-                    </div>
-                    <div class="metric-card">
-                        <div class="metric-value">156</div>
-                        <div class="metric-label">Support Tickets</div>
-                        <div class="metric-change negative">-5.2% vs last month</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Revenue Chart Section -->
-        <section id="revenue" class="card-section">
-            <div class="card">
-                <div class="card-header">
-                    <h2>Monthly Revenue Trend</h2>
-                    <p>Revenue performance over the past 12 months.</p>
+                    <h2>User Distribution</h2>
+                    <p>Number of active users across different regions.</p>
                 </div>
                 <div class="chart-container">
-                    <canvas id="revenueChart"></canvas>
+                    <canvas id="regionChart"></canvas>
                 </div>
             </div>
         </section>
-
-        <!-- User Growth Chart Section -->
-        <section id="users" class="card-section">
-            <div class="card">
-                <div class="card-header">
-                    <h2>User Growth by Segment</h2>
-                    <p>Breakdown of active users across different customer segments.</p>
-                </div>
-                <div class="chart-container">
-                    <canvas id="usersChart"></canvas>
-                </div>
-            </div>
-        </section>
-
-        <!-- Geography Chart Section -->
-        <section id="geography" class="card-section">
-            <div class="card">
-                <div class="card-header">
-                    <h2>Users by Region</h2>
-                    <p>Geographic distribution of the user base.</p>
-                </div>
-                <div class="chart-container">
-                    <canvas id="geographyChart"></canvas>
-                </div>
-            </div>
-        </section>
-
     </main>
 
     <!-- Footer -->
