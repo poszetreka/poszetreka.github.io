@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const regionData = [22400, 14800, 11600, 4200, 1800, 600];
 
     // ---------------------------------------------------------
-    // Horizontal Bar Chart
+    // Vertical Bar Chart
     // ---------------------------------------------------------
     const ctx = document.getElementById("regionChart").getContext("2d");
     new Chart(ctx, {
@@ -41,10 +41,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             ]
         },
-        options: {
+            options: {
             responsive: true,
             maintainAspectRatio: false,
-            indexAxis: "y",
             plugins: {
                 legend: {
                     display: false
@@ -56,12 +55,22 @@ document.addEventListener("DOMContentLoaded", () => {
                     padding: 12,
                     cornerRadius: 8,
                     callbacks: {
-                        label: (ctx) => `${ctx.parsed.x.toLocaleString()} users`
+                        label: (ctx) => `${ctx.parsed.y.toLocaleString()} users`
                     }
                 }
             },
             scales: {
                 x: {
+                    grid: {
+                        display: false
+                    },
+                    ticks: {
+                        font: { size: 12 },
+                        color: "#334155",
+                        weight: "600"
+                    }
+                },
+                y: {
                     grid: {
                         color: "#f1f5f9"
                     },
@@ -77,16 +86,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         color: "#64748b",
                         font: { size: 13, weight: "600" }
                     }
-                },
-                y: {
-                    grid: {
-                        display: false
-                    },
-                    ticks: {
-                        font: { size: 13 },
-                        color: "#334155",
-                        weight: "600"
-                    }
+                }
                 }
             },
             animation: {
